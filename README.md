@@ -52,7 +52,7 @@ Os outros quatro projetos foram comercializados e estão em uso em empresas, con
   * **Deploy & Infra:** Vercel
 
 * **Prévia Ilustrativa:**  
-  *Ilustração estática com dados fictícios, sem cálculo ou integração com produção. A descrição técnica detalhada e a stack de referência precisam ser conferidas no repositório real do FreteHub, não incluído neste pacote.*
+  *Ilustração estática com dados fictícios, sem cálculo ou integração com produção. Arquitetura e banco conferidos diretamente no repositório real do FreteHub: Next.js 15 + TypeScript, mais de 70 rotas de API internas, banco Postgres com 29 tabelas e 78 migrations versionadas (com rollback).*
 
 ---
 
