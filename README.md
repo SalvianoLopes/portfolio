@@ -65,7 +65,7 @@ Além do FreteHub, o portfólio reúne soluções construídas com foco na resol
 | **Sistema de Gestão de Rotas** | Plataforma de criação de rotas, suporte a Milk Run, cálculo automático de rentabilidade e analytics operacional. | React, Tailwind, Supabase, Chart.js | [Demo](https://sistema-rotas-v2.vercel.app) · [Código](https://github.com/SalvianoLopes/-sistema-rotas-logistica-) |
 | **Dashboard de KPIs Operacionais** | Painel de monitoramento de mais de 20 indicadores críticos em tempo real, com metas, histórico de 13 meses e exportação. | React, Chart.js, Supabase, SheetJS | [Demo](https://dashboard-bancario.vercel.app) · [Código](https://github.com/SalvianoLopes/dashboard-bancario) |
 | **Sistema de Transportadora** | Sistema operacional para controle de frota, painel diário de entregas e emissão automática de relatórios em PDF. | React, jsPDF, SheetJS, Tailwind | [Demo](https://sistema-gestao-transportadora.vercel.app) · [Código](https://github.com/SalvianoLopes/sistema-gestao-transportadora) |
-| **Monitor de Canais Críticos** | Ferramenta 100% client-side para processamento instantâneo de planilhas de demandas, filtros avançados e consolidação de dados. | JavaScript, Chart.js, SheetJS, HTML/CSS | [Demo](https://canais-criticos-inbursa.netlify.app) · [Código](https://github.com/SalvianoLopes/monitor-canais-bancarios) |
+| **Monitor de Canais Críticos** | Ferramenta 100% client-side para processamento instantâneo de planilhas de demandas, filtros avançados e consolidação de dados, para uma operação bancária. | JavaScript, Chart.js, SheetJS, HTML/CSS | Projeto comercial em produção — código e demo não públicos |
 
 ---
 
