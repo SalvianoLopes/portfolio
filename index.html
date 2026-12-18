@@ -726,6 +726,16 @@
             box-shadow: 0 16px 48px rgba(0,0,0,0.1);
             transform: translateY(-4px);
         }
+        .data-projects {
+            background: var(--light);
+            padding: 72px 0;
+        }
+        .data-projects-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            max-width: 560px;
+            margin: 0 auto;
+        }
         .card-preview {
             background: var(--dark);
             height: 180px;
@@ -1546,6 +1556,66 @@
                         <span class="tech-pill">Chart.js</span>
                         <span class="tech-pill">SheetJS</span>
                         <span class="tech-pill">HTML/CSS</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ──────────────────── DATA PROJECTS ──────────────────── -->
+<section class="data-projects" id="projetos-dados">
+    <div class="container">
+        <div class="section-header reveal">
+            <div class="section-eyebrow">Projetos de Dados</div>
+            <h2 class="section-title">Engenharia de dados, estudo e prática.</h2>
+            <p class="section-subtitle">Projeto de estudo (não comercial) para praticar ETL, autenticação OAuth 2.0 e tratamento de dados reais de API pública.</p>
+        </div>
+        <div class="data-projects-grid">
+
+            <!-- Project: ETL Aeroporto Schiphol -->
+            <div class="project-card reveal reveal-delay-1">
+                <div class="card-preview">
+                    <div class="card-preview-bar" style="background: linear-gradient(90deg, #06B6D4, #67E8F9)"></div>
+                    <div class="card-preview-topbar">
+                        <div class="d"></div><div class="d"></div><div class="d"></div>
+                    </div>
+                    <div class="card-preview-content">
+                        <div class="cp-row">
+                            <div class="cp-box"><div class="cp-icon" style="background:rgba(6,182,212,0.25)"></div><div class="cp-line" style="width:55%;background:rgba(6,182,212,0.3)"></div></div>
+                            <div class="cp-box"><div class="cp-icon" style="background:rgba(6,182,212,0.15)"></div><div class="cp-line" style="width:45%;background:rgba(6,182,212,0.2)"></div></div>
+                            <div class="cp-box"><div class="cp-icon" style="background:rgba(16,185,129,0.2)"></div><div class="cp-line" style="width:40%;background:rgba(16,185,129,0.2)"></div></div>
+                        </div>
+                        <div class="cp-chart">
+                            <div class="cp-bars">
+                                <div class="cp-bar" style="height:60%;background:rgba(6,182,212,0.5)"></div>
+                                <div class="cp-bar" style="height:85%;background:rgba(6,182,212,0.6)"></div>
+                                <div class="cp-bar" style="height:45%;background:rgba(6,182,212,0.4)"></div>
+                                <div class="cp-bar" style="height:70%;background:rgba(6,182,212,0.5)"></div>
+                                <div class="cp-bar" style="height:90%;background:rgba(6,182,212,0.6)"></div>
+                                <div class="cp-bar" style="height:55%;background:rgba(6,182,212,0.4)"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-tag">ETL · API Pública · OAuth 2.0</div>
+                    <h3>ETL de Dados de Voos (Aeroporto de Schiphol)</h3>
+                    <p class="card-desc">Pipeline em Python que extrai voos, companhias aéreas, tipos de aeronave e destinos da API pública do aeroporto de Schiphol, autenticando via OAuth 2.0 (client credentials). Baseado na Trilha de Engenharia de Dados da Asimov Academy, adaptado por mim para a nova autenticação OAuth 2.0 da API, com diagnóstico próprio de bugs de paginação, fuso horário e bloqueio de gateway.</p>
+                    <div class="card-impact-row">
+                        <div class="card-impact-item">OAuth 2.0 com renovação automática</div>
+                        <div class="card-impact-item">Paginação e deduplicação de dados</div>
+                        <div class="card-impact-item">4.762 voos validados por data</div>
+                    </div>
+                    <div class="card-stack-row">
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">Pandas</span>
+                        <span class="tech-pill">Requests</span>
+                        <span class="tech-pill">OAuth 2.0</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/SalvianoLopes/aeroporto_etl" target="_blank" rel="noopener noreferrer" class="card-link card-link-secondary" style="flex:1">GitHub →</a>
                     </div>
                 </div>
             </div>
