@@ -1569,8 +1569,8 @@
     <div class="container">
         <div class="section-header reveal">
             <div class="section-eyebrow">Projetos de Dados</div>
-            <h2 class="section-title">Engenharia de dados, estudo e prática.</h2>
-            <p class="section-subtitle">Projeto de estudo (não comercial) para praticar ETL, autenticação OAuth 2.0 e tratamento de dados reais de API pública.</p>
+            <h2 class="section-title">Engenharia de dados na prática.</h2>
+            <p class="section-subtitle">Projeto pessoal (não comercial) de ETL com API pública: autenticação OAuth 2.0, tratamento de dados reais e execução em container Docker.</p>
         </div>
         <div class="data-projects-grid">
 
@@ -1602,17 +1602,18 @@
                 <div class="card-body">
                     <div class="card-tag">ETL · API Pública · OAuth 2.0</div>
                     <h3>ETL de Dados de Voos (Aeroporto de Schiphol)</h3>
-                    <p class="card-desc">Pipeline em Python que extrai voos, companhias aéreas, tipos de aeronave e destinos da API pública do aeroporto de Schiphol, autenticando via OAuth 2.0 (client credentials). Baseado na Trilha de Engenharia de Dados da Asimov Academy, adaptado por mim para a nova autenticação OAuth 2.0 da API, com diagnóstico próprio de bugs de paginação, fuso horário e bloqueio de gateway.</p>
+                    <p class="card-desc">Pipeline em Python que extrai voos, companhias aéreas, tipos de aeronave e destinos da API pública do aeroporto de Schiphol, autenticando via OAuth 2.0 (client credentials). Containerizado com Docker (build em dois estágios, usuário sem root, credenciais só em tempo de execução). Baseado na Trilha de Engenharia de Dados da Asimov Academy, adaptado por mim para a nova autenticação OAuth 2.0 da API, com diagnóstico próprio de bugs de paginação, fuso horário e bloqueio de gateway.</p>
                     <div class="card-impact-row">
                         <div class="card-impact-item">OAuth 2.0 com renovação automática</div>
                         <div class="card-impact-item">Paginação e deduplicação de dados</div>
-                        <div class="card-impact-item">4.762 voos validados por data</div>
+                        <div class="card-impact-item">Codeshares identificados: 4.518 linhas → 1.223 voos reais</div>
                     </div>
                     <div class="card-stack-row">
                         <span class="tech-pill">Python</span>
                         <span class="tech-pill">Pandas</span>
                         <span class="tech-pill">Requests</span>
                         <span class="tech-pill">OAuth 2.0</span>
+                        <span class="tech-pill">Docker</span>
                         <span class="tech-pill">Linux</span>
                     </div>
                     <div class="card-links">
