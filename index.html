@@ -1622,6 +1622,63 @@
                 </div>
             </div>
 
+            <!-- Project: Cotações BCB - Airflow -->
+            <div class="project-card reveal reveal-delay-2">
+                <div class="card-preview">
+                    <div class="card-preview-bar" style="background: linear-gradient(90deg, #2563EB, #5EEAD4)"></div>
+                    <div class="card-preview-topbar">
+                        <div class="d"></div><div class="d"></div><div class="d"></div>
+                    </div>
+                    <div class="card-preview-content" style="position:absolute;top:32px;left:0;right:0;bottom:0;justify-content:center">
+                        <div class="cp-row" style="align-items:center;gap:6px">
+                            <div class="cp-box" style="flex:1;justify-content:center;gap:6px;padding:0 6px">
+                                <div class="cp-icon" style="width:16px;height:16px;border-radius:50%;background:rgba(16,185,129,0.25);display:flex;align-items:center;justify-content:center;color:#10B981;font-size:10px;font-weight:700">✓</div>
+                                <span style="font-size:9px;color:rgba(255,255,255,0.6);white-space:nowrap">create_table</span>
+                            </div>
+                            <div style="color:rgba(255,255,255,0.25);font-size:12px">→</div>
+                            <div class="cp-box" style="flex:1;justify-content:center;gap:6px;padding:0 6px">
+                                <div class="cp-icon" style="width:16px;height:16px;border-radius:50%;background:rgba(16,185,129,0.25);display:flex;align-items:center;justify-content:center;color:#10B981;font-size:10px;font-weight:700">✓</div>
+                                <span style="font-size:9px;color:rgba(255,255,255,0.6);white-space:nowrap">extract</span>
+                            </div>
+                            <div style="color:rgba(255,255,255,0.25);font-size:12px">→</div>
+                            <div class="cp-box" style="flex:1;justify-content:center;gap:6px;padding:0 6px">
+                                <div class="cp-icon" style="width:16px;height:16px;border-radius:50%;background:rgba(16,185,129,0.25);display:flex;align-items:center;justify-content:center;color:#10B981;font-size:10px;font-weight:700">✓</div>
+                                <span style="font-size:9px;color:rgba(255,255,255,0.6);white-space:nowrap">transform</span>
+                            </div>
+                            <div style="color:rgba(255,255,255,0.25);font-size:12px">→</div>
+                            <div class="cp-box" style="flex:1;justify-content:center;gap:6px;padding:0 6px">
+                                <div class="cp-icon" style="width:16px;height:16px;border-radius:50%;background:rgba(16,185,129,0.25);display:flex;align-items:center;justify-content:center;color:#10B981;font-size:10px;font-weight:700">✓</div>
+                                <span style="font-size:9px;color:rgba(255,255,255,0.6);white-space:nowrap">load</span>
+                            </div>
+                        </div>
+                        <div class="cp-row" style="justify-content:center">
+                            <span style="font-size:10px;color:rgba(255,255,255,0.4);letter-spacing:0.5px">seg–sex · 19h (America/Sao_Paulo) · DAG success</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <div class="card-tag">ETL · Apache Airflow · PostgreSQL</div>
+                    <h3>Cotações BCB: ETL diário com Apache Airflow</h3>
+                    <p class="card-desc">Pipeline que coleta todo dia útil o dólar (venda) e a meta Selic na API de dados abertos do Banco Central (séries SGS 1 e 432) e grava em PostgreSQL. A orquestração é feita pelo Apache Airflow 3.1 em containers Docker, com execução agendada de segunda a sexta às 19h (America/Sao_Paulo).</p>
+                    <div class="card-impact-row">
+                        <div class="card-impact-item">DAG com 4 tarefas e 2 tentativas automáticas</div>
+                        <div class="card-impact-item">Carga idempotente: upsert sem duplicar em reexecução</div>
+                        <div class="card-impact-item">Dólar e Selic via API SGS do Banco Central</div>
+                    </div>
+                    <div class="card-stack-row">
+                        <span class="tech-pill">Apache Airflow</span>
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">Redis</span>
+                        <span class="tech-pill">Docker Compose</span>
+                        <span class="tech-pill">API REST</span>
+                    </div>
+                    <div class="card-links">
+                        <a href="https://github.com/SalvianoLopes/airflow-cotacoes-bcb" target="_blank" rel="noopener noreferrer" class="card-link card-link-secondary" style="flex:1">GitHub →</a>
+                    </div>
+                </div>
+            </div>
+
         </div>
     </div>
 </section>
